@@ -16,28 +16,37 @@ export default function Navbar() {
 
   return (
     <div
-      className={`sticky top-0 z-50 flex items-center justify-between border-b py-4 transition-all duration-500 ease-out starting:-translate-y-full starting:opacity-0 ${
+      className={`sticky top-0 z-50 border-b py-3 transition-all duration-500 ease-out starting:opacity-0 sm:py-4 ${
         scrolled
-          ? "border-white/30 bg-white/40 px-6 shadow-sm backdrop-blur-md"
-          : "border-transparent bg-transparent px-4"
+          ? "border-white/30 bg-white/40 shadow-sm backdrop-blur-md"
+          : "border-transparent bg-transparent"
       }`}
     >
-      <div>KangSayoer</div>
-      <PillNav
-        items={[{ label: "Contact", href: "/contact" }]}
-        activeHref="/"
-        itemStyle="pill"
-        hoverEffect="fill"
-        indicator="dot"
-        surface="none"
-        size="md"
-        bounce={0.3}
-        stretch={0.5}
-        collapse="never"
-        highlightColor="#245b3a"
-        theme="light"
-        intro={false}
-      />
+      <div
+        className={`
+        mx-auto flex max-w-7xl items-center justify-between gap-4 transition-all duration-500 ease-out starting:-translate-y-full ${
+          scrolled ? "2xl:px-6 md:px-8 px-6" : "2xl:px-0 md:px-6 px-4"
+        }`}
+      >
+        <div className="text-lg font-semibold sm:text-xl 2xl:text-2xl">
+          KangSayoer
+        </div>
+        <PillNav
+          items={[{ label: "Contact", href: "/contact" }]}
+          activeHref="/"
+          itemStyle="pill"
+          hoverEffect="fill"
+          indicator="dot"
+          surface="none"
+          size="lg"
+          bounce={0.3}
+          stretch={0.5}
+          collapse="never"
+          highlightColor="#245b3a"
+          theme="light"
+          intro={false}
+        />
+      </div>
     </div>
   );
 }

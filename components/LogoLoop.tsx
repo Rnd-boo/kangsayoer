@@ -27,8 +27,8 @@ export interface LogoLoopProps {
   speed?: number;
   direction?: 'left' | 'right' | 'up' | 'down';
   width?: number | string;
-  logoHeight?: number;
-  gap?: number;
+  logoHeight?: number | string;
+  gap?: number | string;
   pauseOnHover?: boolean;
   hoverSpeed?: number;
   fadeOut?: boolean;
@@ -1295,8 +1295,8 @@ export const LogoLoop = memo<LogoLoopProps>(
           ? undefined
           : toCssLength(width)
         : (toCssLength(width) ?? '100%'),
-      '--logoloop-gap': `${gap}px`,
-      '--logoloop-logoHeight': `${logoHeight}px`,
+      '--logoloop-gap': toCssLength(gap) ?? '32px',
+      '--logoloop-logoHeight': toCssLength(logoHeight) ?? '28px',
       ...(amount > 0 && {
         '--logoloop-gray': Math.min(1, amount * 2).toFixed(3),
         '--logoloop-dim': (1 - amount * 0.6).toFixed(3)

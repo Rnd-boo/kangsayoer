@@ -4,32 +4,36 @@ import ScrollReveal from "@/components/ScrollReveal";
 import FeatureCard from "./_components/feature-card";
 import { AccordionDemo } from "./_components/faq";
 import Footer from "./_components/footer";
+import ProductSection from "./_components/product";
 
 export default function Home() {
   return (
     <div>
-      <div className="grid md:grid-cols-2 mt-8">
-        <div className="px-4 ">
-          <h1 className="text-5xl text-primary font-bold transition-all duration-600 ease-out starting:-translate-x-24 starting:opacity-0">
+      <div className="grid items-center gap-6 mt-6 md:mt-8 md:grid-cols-2">
+        <div className="xl:pl-40 2xl:pl-48 px-4 sm:px-6">
+          <h1 className="text-4xl sm:text-5xl md:text-4xl lg:text-6xl 2xl:text-7xl text-primary font-bold transition-all duration-600 ease-out starting:-translate-x-24 starting:opacity-0">
             Semua Kebutuhan FnB <br /> Satu Mitra
           </h1>
-          <p className="text-sm mt-3 font-semibold transition-all duration-900 ease-out starting:-translate-x-24 starting:opacity-0">
+          <p className="mt-3 text-sm sm:text-base md:text-sm lg:text-lg 2xl:text-2xl font-semibold transition-all duration-900 ease-out starting:-translate-x-24 starting:opacity-0">
             Menyediakan sayur berkualitas hingga kebutuhan operasional untuk
             berbagai bisnis kuliner anda.
           </p>
         </div>
-        <div className="relative">
-          <Image
-            src="/backg.webp"
-            alt="food-resources"
-            width="1280"
-            height="768"
-            className="right-0 bottom-40"
-          />
+        <Image
+          src="/backg.webp"
+          alt="food-resources"
+          width={1280}
+          height={768}
+          className="h-auto w-full"
+          draggable={false}
+        />
+      </div>
+      <div className="2xl:pl-32 pl-4 sm:pl-6">
+        <div className="w-full bg-[#7db28f]/50 rounded-l-full min-h-fit overflow-hidden">
+          <LogoWave />
         </div>
       </div>
-      <LogoWave />
-      <div className="my-16 px-6">
+      <div className="mt-16 px-4 sm:px-6 xl:mt-20 2xl:mt-36 xl:max-w-6xl mx-auto">
         <ScrollReveal
           highlightColor="#245b3a"
           mode="scrub"
@@ -48,6 +52,12 @@ export default function Home() {
           kebutuhan bisnis Anda terpenuhi dengan baik.
         </ScrollReveal>
       </div>
+      <div className="mb-16 mt-2 flex justify-center sm:mb-20">
+        <ProductSection />
+      </div>
+      <h3 className="mb-4 px-4 text-center text-2xl font-semibold sm:text-3xl">
+        Kenapa <span className="text-primary">Kang Sayoer?</span>
+      </h3>
       <FeatureCard />
       <AccordionDemo />
       <Footer />

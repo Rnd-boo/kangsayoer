@@ -25,20 +25,16 @@ const imageLogos = [
 
 export default function LogoWave() {
   return (
-    <div
-      className="w-full bg-[#7db28f]/50 rounded-l-full ml-2 py-2 min-h-20
-    "
-    >
-      <LogoLoop
-        logos={imageLogos}
-        layout="wave"
-        bend={0.5}
-        magnify={0}
-        labels="none"
-        muted={0.7}
-        speed={40}
-        gap={36}
-      />
-    </div>
+    <LogoLoop
+      logos={imageLogos}
+      layout="line"
+      bend={0.5}
+      magnify={0.6}
+      labels="none"
+      muted={0.5}
+      speed={60}
+      logoHeight="clamp(36px, 6vw, 60px)"
+      gap="clamp(16px, 4vw, 40px)"
+    />
   );
 }

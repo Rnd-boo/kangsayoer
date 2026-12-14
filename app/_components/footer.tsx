@@ -64,7 +64,7 @@ export default function Footer() {
               <p className="text-sm">Have a question or feedback?</p>
               <a
                 href={`mailto:${EMAIL}`}
-                className={`${serif.className} text-2xl hover:underline`}
+                className={`${serif.className} break-words text-xl hover:underline sm:text-2xl`}
               >
                 {EMAIL}
               </a>
@@ -75,7 +75,7 @@ export default function Footer() {
                 href={WA_LINK}
                 target="_blank"
                 rel="noopener noreferrer"
-                className={`${serif.className} text-2xl hover:underline`}
+                className={`${serif.className} text-xl hover:underline sm:text-2xl`}
               >
                 +62 812 3456 7890
               </a>

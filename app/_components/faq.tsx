@@ -7,7 +7,7 @@ import {
 
 export function AccordionDemo() {
   return (
-    <Accordion className="px-6 my-8">
+    <Accordion className="mx-auto 2xl:mt-20 mt-12 xl:mb-8 mb-4 w-full max-w-3xl px-8 lg:px-6">
       <AccordionItem value="shipping">
         <AccordionTrigger>What are your shipping options?</AccordionTrigger>
         <AccordionContent>

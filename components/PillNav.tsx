@@ -136,10 +136,10 @@ const SIZES: Record<string, Record<string, string>> = {
     "--pn-mark": "22px",
   },
   lg: {
-    "--pn-h": "52px",
+    "--pn-h": "50px",
     "--pn-pad": "5px",
     "--pn-inner": "42px",
-    "--pn-x": "20px",
+    "--pn-x": "18px",
     "--pn-font": "15px",
     "--pn-gap": "10px",
     "--pn-mark": "26px",

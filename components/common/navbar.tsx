@@ -3,6 +3,10 @@
 import { useEffect, useState } from "react";
 import PillNav from "../PillNav";
 
+export const WA_LINK = `https://wa.me/${6287868470260}?text=${encodeURIComponent(
+  "Hello KangSayoer, Saya mau melakukan pemesanan.",
+)}`;
+
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
 
@@ -32,8 +36,12 @@ export default function Navbar() {
           KangSayoer
         </div>
         <PillNav
-          items={[{ label: "Contact", href: "/contact" }]}
-          activeHref="/"
+          items={[
+            {
+              label: "Contact",
+              href: `${WA_LINK}`,
+            },
+          ]}
           itemStyle="pill"
           hoverEffect="fill"
           indicator="dot"

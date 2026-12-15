@@ -1,14 +1,8 @@
-import { Cormorant_Garamond } from "next/font/google";
 import { FaInstagram, FaFacebookF, FaXTwitter } from "react-icons/fa6";
 import Aurora from "@/components/Aurora";
-
-const serif = Cormorant_Garamond({ subsets: ["latin"], weight: ["600"] });
+import { WA_LINK } from "@/components/common/navbar";
 
 const EMAIL = "cs@kangsayoer.com";
-const WHATSAPP = "6281234567890";
-const WA_LINK = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(
-  "Hello KangSayoer, I want to order vegetables.",
-)}`;
 
 const socials = [
   { label: "Instagram", href: "https://instagram.com/", Icon: FaInstagram },
@@ -38,7 +32,7 @@ export default function Footer() {
       <div className="relative z-10 mx-auto max-w-6xl">
         <div className="flex flex-col gap-10 sm:flex-row sm:justify-between">
           <div>
-            <p className={`${serif.className} text-3xl`}>KangSayoer</p>
+            <p className={`font-heading text-3xl`}>KangSayoer</p>
             <p className="mt-1 text-sm">
               Fresh vegetables, straight to your door.
             </p>
@@ -64,7 +58,7 @@ export default function Footer() {
               <p className="text-sm">Have a question or feedback?</p>
               <a
                 href={`mailto:${EMAIL}`}
-                className={`${serif.className} break-words text-xl hover:underline sm:text-2xl`}
+                className={` wrap-break-words text-xl hover:underline sm:text-2xl`}
               >
                 {EMAIL}
               </a>
@@ -75,9 +69,9 @@ export default function Footer() {
                 href={WA_LINK}
                 target="_blank"
                 rel="noopener noreferrer"
-                className={`${serif.className} text-xl hover:underline sm:text-2xl`}
+                className={` text-xl hover:underline sm:text-2xl`}
               >
-                +62 812 3456 7890
+                +62 878 6847 0260
               </a>
             </div>
           </address>

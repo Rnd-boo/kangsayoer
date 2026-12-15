@@ -9,24 +9,39 @@ export function AccordionDemo() {
   return (
     <Accordion className="mx-auto 2xl:mt-20 mt-12 xl:mb-8 mb-4 w-full max-w-3xl px-8 lg:px-6">
       <AccordionItem value="shipping">
-        <AccordionTrigger>What are your shipping options?</AccordionTrigger>
+        <AccordionTrigger>
+          Apakah saya bisa menentukan jadwal pengiriman?
+        </AccordionTrigger>
         <AccordionContent>
-          We offer standard (5-7 days), express (2-3 days), and overnight
-          shipping. Free shipping on international orders.
+          Jadwal pengantaran fleksibel sesuai kebutuhan.
         </AccordionContent>
       </AccordionItem>
       <AccordionItem value="returns">
-        <AccordionTrigger>What is your return policy?</AccordionTrigger>
+        <AccordionTrigger>
+          Apakah produk yang diterima bisa ditukar?
+        </AccordionTrigger>
         <AccordionContent>
-          Returns accepted within 30 days. Items must be unused and in original
-          packaging. Refunds processed within 5-7 business days.
+          Bisa. Penukaran berlaku apabila sayuran yang diterima dalam kondisi
+          kurang baik atau terdapat ketidaksesuaian produk akibat kesalahan
+          pembelian oleh tim Kang Sayoer, selama spesifikasi pesanan telah
+          disampaikan dengan jelas.
         </AccordionContent>
       </AccordionItem>
       <AccordionItem value="support">
-        <AccordionTrigger>How can I contact customer support?</AccordionTrigger>
+        <AccordionTrigger>
+          Bagaimana cara menghubungi customer support?
+        </AccordionTrigger>
         <AccordionContent>
-          Reach us via email, live chat, or phone. We respond within 24 hours
-          during business days.
+          Anda dapat menghubungi tim Kang Sayoer melalui email, WhatsApp, maupun
+          panggilan telepon. Kami akan berupaya merespons setiap pertanyaan
+          dalam waktu maksimal 24 jam pada hari kerja.
+        </AccordionContent>
+      </AccordionItem>
+      <AccordionItem value="off">
+        <AccordionTrigger>Bagaimana memesan pada hari libur?</AccordionTrigger>
+        <AccordionContent>
+          <span className="font-medium">Kami tersedia setiap hari.</span> Untuk
+          pemesanan hari libur dilakukan H-1 kebutuhan.
         </AccordionContent>
       </AccordionItem>
     </Accordion>

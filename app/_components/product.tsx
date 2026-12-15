@@ -29,9 +29,9 @@ const images = [
   {
     src: "/Pluginicon-3.png",
     alt: "Plugin 3",
-    label: "Telur",
+    label: "Lauk",
     href: "#",
-    // href: "/product/Eggs",
+    // href: "/product/proteins",
   },
 
   {

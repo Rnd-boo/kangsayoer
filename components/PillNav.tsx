@@ -888,7 +888,7 @@ const PillNav = ({
       );
     }
     return (
-      <LinkComponent href={item.href} {...props}>
+      <LinkComponent href={item.href} {...props} target="_blank">
         {children}
       </LinkComponent>
     );

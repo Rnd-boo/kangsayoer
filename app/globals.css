@@ -88,6 +88,8 @@
   --sidebar-accent-foreground: oklch(0.205 0 0);
   --sidebar-border: oklch(0.922 0 0);
   --sidebar-ring: oklch(0.708 0 0);
+  --font-heading: var(--font-jakarta);
+  --font-body: var(--font-dm-sans);
 }
 
 /* .dark {
@@ -123,7 +125,17 @@
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.556 0 0);
 } */
-
+body {
+  font-family: var(--font-body), sans-serif;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading), sans-serif;
+}
 @layer base {
   * {
     @apply border-border outline-ring/50;

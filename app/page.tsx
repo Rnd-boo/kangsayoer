@@ -11,10 +11,10 @@ export default function Home() {
     <div>
       <div className="grid items-center gap-6 mt-6 md:mt-8 md:grid-cols-2">
         <div className="xl:pl-40 2xl:pl-48 px-4 sm:px-6">
-          <h1 className="text-4xl sm:text-5xl md:text-4xl lg:text-6xl 2xl:text-7xl text-primary font-bold transition-all duration-600 ease-out starting:-translate-x-24 starting:opacity-0">
+          <h1 className="text-4xl sm:text-5xl md:text-4xl lg:text-6xl 2xl:text-7xl text-primary font-extrabold transition-all duration-600 ease-out starting:-translate-x-24 starting:opacity-0 font-heading">
             Semua Kebutuhan FnB <br /> Satu Mitra
           </h1>
-          <p className="mt-3 text-sm sm:text-base md:text-sm lg:text-lg 2xl:text-2xl font-semibold transition-all duration-900 ease-out starting:-translate-x-24 starting:opacity-0">
+          <p className="mt-3 text-sm sm:text-base md:text-sm lg:text-lg 2xl:text-2xl font-semibold transition-all duration-900 ease-out starting:-translate-x-24 starting:opacity-0 font-body">
             Menyediakan sayur berkualitas hingga kebutuhan operasional untuk
             berbagai bisnis kuliner anda.
           </p>
@@ -55,7 +55,7 @@ export default function Home() {
       <div className="mb-16 mt-2 flex justify-center sm:mb-20">
         <ProductSection />
       </div>
-      <h3 className="mb-4 px-4 text-center text-2xl font-semibold sm:text-3xl">
+      <h3 className="mb-4 px-4 text-center text-2xl font-semibold sm:text-3xl font-heading">
         Kenapa <span className="text-primary">Kang Sayoer?</span>
       </h3>
       <FeatureCard />

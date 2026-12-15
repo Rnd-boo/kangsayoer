@@ -3,6 +3,7 @@ import "./globals.css";
 import Navbar from "@/components/common/navbar";
 
 import { Plus_Jakarta_Sans, DM_Sans } from "next/font/google";
+import Footer from "./_components/footer";
 
 const jakartaSans = Plus_Jakarta_Sans({
   variable: "--font-jakarta",
@@ -32,6 +33,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body>
         <Navbar />
         {children}
+        <Footer />
       </body>
     </html>
   );

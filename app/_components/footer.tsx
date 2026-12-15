@@ -12,7 +12,7 @@ const socials = [
 
 export default function Footer() {
   return (
-    <footer className="relative overflow-hidden px-6 pb-6 pt-24 text-foreground">
+    <footer className="relative overflow-hidden px-6 pb-6 pt-24 text-foreground mt-10">
       <div className="pointer-events-none absolute inset-0">
         <Aurora
           colorStops={["#245b3a", "#245b3a", "#245b3a"]}

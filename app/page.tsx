@@ -3,7 +3,6 @@ import LogoWave from "./_components/logo-wave";
 import ScrollReveal from "@/components/ScrollReveal";
 import FeatureCard from "./_components/feature-card";
 import { AccordionDemo } from "./_components/faq";
-import Footer from "./_components/footer";
 import ProductSection from "./_components/product";
 
 export default function Home() {
@@ -60,7 +59,6 @@ export default function Home() {
       </h3>
       <FeatureCard />
       <AccordionDemo />
-      <Footer />
     </div>
   );
 }

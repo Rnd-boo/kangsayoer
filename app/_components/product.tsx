@@ -9,37 +9,32 @@ const images = [
     src: "/Pluginicon-5.png",
     alt: "Plugin 5",
     label: "Buah",
-    href: "#",
-    // href: "/product/fruit",
+    href: "/product/fruit",
   },
   {
     src: "/Pluginicon-2.png",
     alt: "Plugin 2",
     label: "Minyak & Saus",
-    href: "#",
-    // href: "/product/oil",
+    href: "/product/oil",
   },
   {
     src: "/Pluginicon-4.png",
     alt: "Plugin 4",
     label: "Rempah",
-    href: "#",
-    // href: "/product/spices",
+    href: "/product/spices",
   },
   {
     src: "/Pluginicon-3.png",
     alt: "Plugin 3",
     label: "Lauk",
-    href: "#",
-    // href: "/product/proteins",
+    href: "/product/proteins",
   },
 
   {
     src: "/Pluginicon-1.png",
     alt: "Plugin 1",
     label: "Sayuran",
-    href: "#",
-    // href: "/product/vegetables",
+    href: "/product/vegetables",
   },
 ];
 

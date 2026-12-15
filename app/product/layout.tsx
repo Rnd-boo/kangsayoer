@@ -12,7 +12,7 @@ export default function ProductLayout({
   const router = useRouter();
   const pathname = usePathname();
   return (
-    <div className="px-12">
+    <div className="px-4 sm:px-6 md:px-8 lg:px-12">
       <Button
         className="flex"
         onClick={router.back}
@@ -27,7 +27,9 @@ export default function ProductLayout({
           Our {pathname.slice(9)}
         </p>
       </div>
-      <main className="px-20">{children}</main>
+      <main className="px-0 sm:px-2 md:px-4 lg:px-6 xl:px-8 2xl:px-12">
+        {children}
+      </main>
     </div>
   );
 }

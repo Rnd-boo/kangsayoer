@@ -47,15 +47,13 @@ export const proteins = [
     id: 7,
     name: "Daging Giling",
     category: "Beef",
-    image:
-      "https://images.unsplash.com/photo-1588347818036-4c7a4f2d9f8c?w=500&q=80",
+    image: "/assets/giling.jpeg",
   },
   {
     id: 8,
     name: "Iga Sapi",
     category: "Beef",
-    image:
-      "https://images.unsplash.com/photo-1544025162-d76694265947?w=500&q=80",
+    image: "/assets/iga.jpeg",
   },
   {
     id: 9,
@@ -68,22 +66,20 @@ export const proteins = [
     id: 10,
     name: "Ikan Salmon",
     category: "Seafood",
-    image:
-      "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=500&q=80",
+    image: "/assets/salmon.jpeg",
   },
   {
     id: 11,
     name: "Ikan Tuna",
     category: "Seafood",
-    image:
-      "https://images.unsplash.com/photo-1544943910-4c1dc44aab44?w=500&q=80",
+    image: "/assets/tuna.jpeg",
   },
   {
     id: 12,
     name: "Ikan Dori",
     category: "Seafood",
     image:
-      "https://images.unsplash.com/photo-1510130387422-82bed34b37e9?w=500&q=80",
+      "https://images.unsplash.com/photo-1773739685848-a46fb41ae4f0?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
   },
   {
     id: 13,
@@ -97,28 +93,27 @@ export const proteins = [
     name: "Cumi-Cumi",
     category: "Seafood",
     image:
-      "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=500&q=80",
+      "https://images.unsplash.com/photo-1762508338570-bfbbac03bec4?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
   },
   {
     id: 15,
     name: "Kepiting",
     category: "Seafood",
     image:
-      "https://images.unsplash.com/photo-1559737558-2f5a35f4523b?w=500&q=80",
+      "https://images.unsplash.com/photo-1573699209155-e1364b8746a5?q=80&w=1335&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
   },
   {
     id: 16,
     name: "Tahu",
     category: "Plant-Based",
     image:
-      "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&q=80",
+      "https://images.unsplash.com/photo-1661349008073-136bed6e6788?q=80&w=1287&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
   },
   {
     id: 17,
     name: "Tempe",
     category: "Plant-Based",
-    image:
-      "https://images.unsplash.com/photo-1594282486552-05b4d80fbb9f?w=500&q=80",
+    image: "/assets/tempe.jpeg",
   },
   {
     id: 18,
@@ -132,14 +127,14 @@ export const proteins = [
     name: "Bacon",
     category: "Processed Meat",
     image:
-      "https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=500&q=80",
+      "https://images.unsplash.com/photo-1587316925366-326c1ca7b29e?q=80&w=1480&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
   },
   {
     id: 20,
     name: "Bakso",
     category: "Processed Meat",
     image:
-      "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=500&q=80",
+      "https://images.unsplash.com/photo-1779939855594-5fae616d0481?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
   },
 ];
 

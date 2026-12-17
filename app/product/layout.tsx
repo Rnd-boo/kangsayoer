@@ -30,6 +30,10 @@ export default function ProductLayout({
       <main className="px-0 sm:px-2 md:px-4 lg:px-6 xl:px-8 2xl:px-12">
         {children}
       </main>
+      <p className="text-center mt-16  font-semibold text-lg">
+        Kebutuhan Anda belum tersedia di katalog kami? Jangan ragu menghubungi
+        tim Kang Sayoer untuk permintaan kebutuhanmu.
+      </p>
     </div>
   );
 }

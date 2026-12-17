@@ -27,7 +27,7 @@ export const vegetables = [
     name: "Kembang Kol",
     category: "Sayuran Bunga",
     image:
-      "https://images.unsplash.com/photo-1568584711271-6c929fb49e00?w=500&q=80",
+      "https://images.unsplash.com/photo-1566842600175-97dca489844f?q=80&w=1364&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
   },
   {
     id: 5,
@@ -41,14 +41,14 @@ export const vegetables = [
     name: "Pakcoy",
     category: "Sayuran Daun",
     image:
-      "https://images.unsplash.com/photo-1515543904379-3d757afe72e4?w=500&q=80",
+      "https://images.unsplash.com/photo-1708798534031-3711ec8cc16e?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
   },
   {
     id: 7,
     name: "Sawi Putih",
     category: "Sayuran Daun",
     image:
-      "https://images.unsplash.com/photo-1582515073490-39981397c445?w=500&q=80",
+      "https://images.unsplash.com/photo-1665525928337-7e5b116bf82a?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
   },
   {
     id: 8,
@@ -61,8 +61,7 @@ export const vegetables = [
     id: 9,
     name: "Kangkung",
     category: "Sayuran Daun",
-    image:
-      "https://images.unsplash.com/photo-1574316071802-0d684efa7bf5?w=500&q=80",
+    image: "/assets/kangkung.jpeg",
   },
   {
     id: 10,
@@ -104,21 +103,21 @@ export const vegetables = [
     name: "Terong",
     category: "Sayuran Buah",
     image:
-      "https://images.unsplash.com/photo-1654781460784-7b9a3e8e4e15?w=500&q=80",
+      "https://images.unsplash.com/photo-1615484477201-9f4953340fab?q=80&w=1374&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
   },
   {
     id: 16,
     name: "Daun Bawang",
     category: "Bumbu & Aromatik",
     image:
-      "https://images.unsplash.com/photo-1583119022894-919a9b7f4e9c?w=500&q=80",
+      "https://images.unsplash.com/photo-1602769515559-e15133a7e992?q=80&w=1309&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
   },
   {
     id: 17,
     name: "Seledri",
     category: "Bumbu & Aromatik",
     image:
-      "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=500&q=80",
+      "https://images.unsplash.com/photo-1708436477404-1eb3b584b2b4?q=80&w=1287&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
   },
   {
     id: 18,
@@ -145,8 +144,7 @@ export const vegetables = [
     id: 21,
     name: "Cabai Rawit",
     category: "Fresh Aromatics",
-    image:
-      "https://images.unsplash.com/photo-1588252303782-cb80119abd6d?w=500&q=80",
+    image: "/assets/cabeRawit.jpeg",
   },
 ];
 

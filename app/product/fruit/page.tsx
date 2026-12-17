@@ -14,7 +14,7 @@ export const fruits = [
     name: "Jeruk Nipis",
     category: "Buah Citrus",
     image:
-      "https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?w=500&q=80",
+      "https://images.unsplash.com/photo-1588514206464-214a4d63ed18?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
   },
   {
     id: 3,
@@ -65,7 +65,7 @@ export const fruits = [
     name: "Kelapa",
     category: "Buah Tropis",
     image:
-      "https://images.unsplash.com/photo-1550483295-3c4d9a7c1a5d?w=500&q=80",
+      "https://images.unsplash.com/photo-1560769680-ba2f3767c785?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
   },
   {
     id: 11,
@@ -90,7 +90,6 @@ export const fruits = [
     image:
       "https://images.unsplash.com/photo-1498557850523-fd3d118b962e?w=500&q=80",
   },
-
   // Buah Segar
   {
     id: 16,

@@ -7,16 +7,18 @@ export default function ProductCard({ products }: { products: Product[] }) {
   return (
     <div className="flex flex-wrap gap-2 gap-y-6 justify-center">
       {products.map((product: Product) => (
-        <Card key={product.name}>
-          <CardContent>
+        <Card key={product.name} className="h-48 w-36 sm:w-40">
+          <CardContent className="flex min-h-0 flex-1 flex-col items-center">
             <Image
-              alt="Product image"
+              alt={product.name}
               src={product.image}
               height={400}
               width={400}
-              className="h-20 w-20 object-cover sm:h-24 sm:w-24 md:h-28 md:w-28 lg:h-32 lg:w-32 xl:h-36 xl:w-36 2xl:h-40 2xl:w-40"
+              className="size-20 shrink-0 rounded-sm object-cover shadow-xl/20 shadow-primary sm:size-24"
             />
-            <p className="text-center mt-2 font-medium">{product.name}</p>
+            <p className="mt-2 flex min-h-0 w-full flex-1 items-center justify-center overflow-y-auto break-words text-center font-medium [overflow-wrap:anywhere]">
+              {product.name}
+            </p>
           </CardContent>
         </Card>
       ))}

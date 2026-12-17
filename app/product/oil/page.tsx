@@ -4,35 +4,7 @@ export const oilsAndSauces = [
   // Cooking Oils
   {
     id: 1,
-    name: "Minyak Goreng",
-    category: "Cooking Oils",
-    image:
-      "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=500&q=80",
-  },
-  {
-    id: 2,
-    name: "Minyak Zaitun",
-    category: "Cooking Oils",
-    image:
-      "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=500&q=80",
-  },
-  {
-    id: 3,
-    name: "Minyak Wijen",
-    category: "Cooking Oils",
-    image:
-      "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=500&q=80",
-  },
-  {
-    id: 4,
-    name: "Minyak Kelapa",
-    category: "Cooking Oils",
-    image:
-      "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=500&q=80",
-  },
-  {
-    id: 5,
-    name: "Minyak Canola",
+    name: "Minyak",
     category: "Cooking Oils",
     image:
       "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=500&q=80",
@@ -43,36 +15,27 @@ export const oilsAndSauces = [
     id: 6,
     name: "Kecap Manis",
     category: "Table Sauces",
-    image:
-      "https://images.unsplash.com/photo-1607305387299-a3d9611cd469?w=500&q=80",
+    image: "/kecapmanis.jpg",
   },
   {
     id: 7,
     name: "Kecap Asin",
     category: "Table Sauces",
-    image:
-      "https://images.unsplash.com/photo-1607305387299-a3d9611cd469?w=500&q=80",
+    image: "/kecapasin.jpg",
   },
   {
     id: 8,
-    name: "Saus Sambal",
+    name: "Saus Sambal / Tomat",
     category: "Table Sauces",
-    image:
-      "https://images.unsplash.com/photo-1472476443507-c7a5948772fc?w=500&q=80",
+    image: "/saus.jpg",
   },
-  {
-    id: 9,
-    name: "Saus Tomat",
-    category: "Table Sauces",
-    image:
-      "https://images.unsplash.com/photo-1472476443507-c7a5948772fc?w=500&q=80",
-  },
+
   {
     id: 10,
     name: "Mayones",
     category: "Table Sauces",
     image:
-      "https://images.unsplash.com/photo-1585325701165-351af916e581?w=500&q=80",
+      "https://images.unsplash.com/photo-1758700835219-0422fdc4dd54?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
   },
 
   // Cooking Sauces
@@ -80,36 +43,27 @@ export const oilsAndSauces = [
     id: 11,
     name: "Saus Tiram",
     category: "Cooking Sauces",
-    image:
-      "https://images.unsplash.com/photo-1607305387299-a3d9611cd469?w=500&q=80",
+    image: "/112827468.avif",
   },
   {
     id: 12,
     name: "Saus Teriyaki",
     category: "Cooking Sauces",
-    image:
-      "https://images.unsplash.com/photo-1607305387299-a3d9611cd469?w=500&q=80",
+    image: "/assets/teriyaki.webp",
   },
   {
     id: 13,
     name: "Saus BBQ",
     category: "Cooking Sauces",
     image:
-      "https://images.unsplash.com/photo-1472476443507-c7a5948772fc?w=500&q=80",
+      "https://images.unsplash.com/photo-1582998488406-08750eeb6d7b?q=80&w=686&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
   },
   {
     id: 14,
     name: "Saus Worcestershire",
     category: "Cooking Sauces",
     image:
-      "https://images.unsplash.com/photo-1607305387299-a3d9611cd469?w=500&q=80",
-  },
-  {
-    id: 15,
-    name: "Saus Tiram Premium",
-    category: "Cooking Sauces",
-    image:
-      "https://images.unsplash.com/photo-1607305387299-a3d9611cd469?w=500&q=80",
+      "https://images.unsplash.com/photo-1662523978645-8c0bfb15f2f8?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
   },
 
   // Vinegars & Condiments
@@ -117,36 +71,14 @@ export const oilsAndSauces = [
     id: 16,
     name: "Cuka Masak",
     category: "Vinegars & Condiments",
-    image:
-      "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=500&q=80",
+    image: "/assets/cuka.jpg",
   },
   {
     id: 17,
     name: "Cuka Apel",
     category: "Vinegars & Condiments",
     image:
-      "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=500&q=80",
-  },
-  {
-    id: 18,
-    name: "Saus Ikan",
-    category: "Vinegars & Condiments",
-    image:
-      "https://images.unsplash.com/photo-1607305387299-a3d9611cd469?w=500&q=80",
-  },
-  {
-    id: 19,
-    name: "Mustard",
-    category: "Vinegars & Condiments",
-    image:
-      "https://images.unsplash.com/photo-1472476443507-c7a5948772fc?w=500&q=80",
-  },
-  {
-    id: 20,
-    name: "Saus Pesto",
-    category: "Vinegars & Condiments",
-    image:
-      "https://images.unsplash.com/photo-1472476443507-c7a5948772fc?w=500&q=80",
+      "https://images.unsplash.com/photo-1628268909461-ec1eec52a74e?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
   },
 ];
 

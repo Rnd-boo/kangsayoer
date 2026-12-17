@@ -14,6 +14,7 @@ export default function ProductCard({ products }: { products: Product[] }) {
               src={product.image}
               height={400}
               width={400}
+              draggable={false}
               className="size-20 shrink-0 rounded-sm object-cover shadow-xl/20 shadow-primary sm:size-24"
             />
             <p className="mt-2 flex min-h-0 w-full flex-1 items-center justify-center overflow-y-auto break-words text-center font-medium [overflow-wrap:anywhere]">

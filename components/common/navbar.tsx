@@ -2,10 +2,8 @@
 
 import { useEffect, useState } from "react";
 import PillNav from "../PillNav";
-
-export const WA_LINK = `https://wa.me/${6287868470260}?text=${encodeURIComponent(
-  "Hello KangSayoer, Saya mau melakukan pemesanan.",
-)}`;
+import { WA_LINK } from "@/lib/constant/constant";
+import Link from "next/link";
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -32,9 +30,12 @@ export default function Navbar() {
           scrolled ? "2xl:px-6 md:px-8 px-6" : "2xl:px-0 md:px-6 px-4"
         }`}
       >
-        <div className="text-lg font-semibold sm:text-xl 2xl:text-2xl">
-          KangSayoer
-        </div>
+        <Link
+          href="/"
+          className="text-lg font-semibold sm:text-xl 2xl:text-2xl"
+        >
+          Kang Sayoer
+        </Link>
         <PillNav
           items={[
             {

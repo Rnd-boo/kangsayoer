@@ -1,38 +1,37 @@
-"use client";
-
 import { Button } from "@/components/ui/button";
-import { ArrowLeft } from "lucide-react";
-import { usePathname, useRouter } from "next/navigation";
+import { WA_LINK } from "@/lib/constant/constant";
+import { ArrowLeft, ArrowRight } from "lucide-react";
+import { FaWhatsapp } from "react-icons/fa6";
+
+import Link from "next/link";
 
 export default function ProductLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  const router = useRouter();
-  const pathname = usePathname();
   return (
     <div className="px-4 sm:px-6 md:px-8 lg:px-12">
-      <Button
-        className="flex"
-        onClick={router.back}
-        type="button"
-        variant="link"
+      <Link
+        href="/"
+        className="inline-flex items-center gap-1 py-2 text-sm font-medium text-primary underline-offset-4 hover:underline"
       >
-        <ArrowLeft />
-        Back to home
-      </Button>
-      <div className="mt-2 mb-4">
-        <p className="text-center font-semibold text-xl capitalize">
-          Our {pathname.slice(9)}
-        </p>
-      </div>
+        <ArrowLeft className="size-4" />
+        Kembali ke beranda
+      </Link>
+
       <main className="px-0 sm:px-2 md:px-4 lg:px-6 xl:px-8 2xl:px-12">
         {children}
       </main>
-      <p className="text-center mt-16  font-semibold text-lg">
-        Kebutuhan Anda belum tersedia di katalog kami? Jangan ragu menghubungi
-        tim Kang Sayoer untuk permintaan kebutuhanmu.
+      <p className="text-center mt-16  font-semibold text-lg ">
+        Kebutuhan Anda belum tersedia di katalog kami?{" "}
+        <Link href={WA_LINK} target="_blank" rel="noopener noreferrer">
+          <Button className="hover:gap-4">
+            <FaWhatsapp /> <ArrowRight />
+          </Button>
+        </Link>
+        <br />
+        Jangan ragu menghubungi tim Kang Sayoer untuk permintaan kebutuhanmu.
       </p>
     </div>
   );

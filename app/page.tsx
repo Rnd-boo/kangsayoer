@@ -5,9 +5,33 @@ import FeatureCard from "./_components/feature-card";
 import { AccordionDemo } from "./_components/faq";
 import ProductSection from "./_components/product";
 
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: "Kang Sayoer",
+  url: "https://kangsayoer.com",
+  email: "cs@kangsayoer.com",
+  telephone: "+6287868470260",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "Jl. Berjaya Komplek Cemara Asri",
+    addressLocality: "Medan",
+    addressRegion: "Sumatera Utara",
+    postalCode: "20221", // your real postal code
+    addressCountry: "ID",
+  },
+  areaServed: { "@type": "City", name: "Medan" },
+  sameAs: ["https://instagram.com/kang.sayoer"],
+};
 export default function Home() {
   return (
     <div>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+        }}
+      />
       <div className="grid items-center gap-6 mt-6 md:mt-8 md:grid-cols-2">
         <div className="xl:pl-40 2xl:pl-48 px-4 sm:px-6">
           <h1 className="text-4xl sm:text-5xl md:text-4xl lg:text-6xl 2xl:text-7xl text-primary font-extrabold transition-all duration-600 ease-out starting:-translate-x-24 starting:opacity-0 font-heading">
@@ -19,12 +43,13 @@ export default function Home() {
           </p>
         </div>
         <Image
-          src="/backg.webp"
+          src="/heroImage.webp"
           alt="food-resources"
-          width={1280}
-          height={768}
+          width={1210}
+          height={833}
           className="h-auto w-full"
           draggable={false}
+          preload
         />
       </div>
       <div className="2xl:pl-32 pl-4 sm:pl-6">

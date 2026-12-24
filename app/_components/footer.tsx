@@ -1,20 +1,30 @@
-import { FaInstagram, FaFacebookF, FaXTwitter } from "react-icons/fa6";
-import Aurora from "@/components/Aurora";
-import { WA_LINK } from "@/components/common/navbar";
+import { FaInstagram } from "react-icons/fa6";
+import { EMAIL, PHONE_DISPLAY, WA_LINK } from "@/lib/constant/constant";
+import Link from "next/link";
+import AuroraLazy from "@/components/common/aurora-lazy";
 
-const EMAIL = "cs@kangsayoer.com";
-
+// Add Facebook / X back here once you have real account URLs.
 const socials = [
-  { label: "Instagram", href: "https://instagram.com/", Icon: FaInstagram },
-  { label: "Facebook", href: "https://facebook.com/", Icon: FaFacebookF },
-  { label: "X", href: "https://x.com/", Icon: FaXTwitter },
+  {
+    label: "Instagram",
+    href: "https://instagram.com/kang.sayoer",
+    Icon: FaInstagram,
+  },
+];
+
+const categories = [
+  { href: "/product/vegetables", label: "Sayuran" },
+  { href: "/product/fruit", label: "Buah" },
+  { href: "/product/spices", label: "Rempah" },
+  { href: "/product/proteins", label: "Lauk" },
+  { href: "/product/oil", label: "Minyak & Saus" },
 ];
 
 export default function Footer() {
   return (
-    <footer className="relative overflow-hidden px-6 pb-6 pt-24 text-foreground mt-10">
+    <footer className="relative mt-10 overflow-hidden px-6 pb-6 pt-24 text-foreground">
       <div className="pointer-events-none absolute inset-0">
-        <Aurora
+        <AuroraLazy
           colorStops={["#245b3a", "#245b3a", "#245b3a"]}
           blend={0.3}
           height={0.9}
@@ -30,11 +40,11 @@ export default function Footer() {
       </div>
 
       <div className="relative z-10 mx-auto max-w-6xl">
-        <div className="flex flex-col gap-10 sm:flex-row sm:justify-between">
+        <div className="grid gap-10 md:grid-cols-3">
           <div>
-            <p className={`font-heading text-3xl`}>KangSayoer</p>
+            <p className="font-heading text-3xl">Kang Sayoer</p>
             <p className="mt-1 text-sm">
-              Fresh vegetables, straight to your door.
+              Kebutuhan FnB segar, langsung ke tempat usaha Anda di Medan.
             </p>
 
             <div className="mt-5 flex gap-3">
@@ -53,32 +63,45 @@ export default function Footer() {
             </div>
           </div>
 
-          <address className="space-y-5 not-italic sm:text-right">
+          <nav aria-label="Kategori produk" className="md:justify-self-center">
+            <p className="text-sm font-semibold">Produk Kami</p>
+            <ul className="mt-2 space-y-1 text-sm">
+              {categories.map(({ href, label }) => (
+                <li key={href}>
+                  <Link href={href} className="hover:underline">
+                    {label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+
+          <address className="space-y-5 not-italic md:text-right">
             <div>
-              <p className="text-sm">Have a question or feedback?</p>
+              <p className="text-sm">Ada pertanyaan atau masukan?</p>
               <a
                 href={`mailto:${EMAIL}`}
-                className={` wrap-break-words text-xl hover:underline sm:text-2xl`}
+                className="wrap-break-word text-lg hover:underline md:text-xl"
               >
                 {EMAIL}
               </a>
             </div>
             <div>
-              <p className="text-sm">Chat with us on WhatsApp</p>
+              <p className="text-sm">Chat via WhatsApp</p>
               <a
                 href={WA_LINK}
                 target="_blank"
                 rel="noopener noreferrer"
-                className={` text-xl hover:underline sm:text-2xl`}
+                className="text-lg hover:underline md:text-xl"
               >
-                +62 878 6847 0260
+                {PHONE_DISPLAY}
               </a>
             </div>
           </address>
         </div>
 
         <p className="mt-10 border-t border-[#245b3a]/30 pt-4 text-center text-xs">
-          © 2026 KangSayoer. All rights reserved.
+          © 2026 Kang Sayoer. Hak cipta dilindungi.
         </p>
       </div>
     </footer>

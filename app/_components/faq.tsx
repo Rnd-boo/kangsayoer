@@ -8,6 +8,7 @@ import {
 export function AccordionDemo() {
   return (
     <Accordion className="mx-auto 2xl:mt-20 mt-12 xl:mb-8 mb-4 w-full max-w-3xl px-8 lg:px-6">
+      <p className="text-center font-semibold text-2xl mb-3">FAQ</p>
       <AccordionItem value="shipping">
         <AccordionTrigger>
           Apakah saya bisa menentukan jadwal pengiriman?

@@ -3,23 +3,23 @@ import LogoLoop from "@/components/LogoLoop";
 const imageLogos = [
   {
     src: "/yimayila.png",
-    alt: "Company 1",
+    alt: "YimaYila",
   },
   {
     src: "/riccijpg.jpg",
-    alt: "Company 2",
+    alt: "Ricci Cafe",
   },
   {
     src: "/magal.png",
-    alt: "Company 3",
+    alt: "Magal Korean BBQ",
   },
   {
     src: "/kinta.jpg",
-    alt: "Company 4",
+    alt: "Warung Kinta",
   },
   {
     src: "/bakmi.jpg",
-    alt: "Company 5",
+    alt: "Bakmi Kho",
   },
 ];
 

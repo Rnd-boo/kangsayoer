@@ -1,9 +1,10 @@
-import { Button } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
 import { WA_LINK } from "@/lib/constant/constant";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa6";
 
 import Link from "next/link";
+import { cn } from "cn";
 
 export default function ProductLayout({
   children,
@@ -25,10 +26,16 @@ export default function ProductLayout({
       </main>
       <p className="text-center mt-16  font-semibold text-lg ">
         Kebutuhan Anda belum tersedia di katalog kami?{" "}
-        <Link href={WA_LINK} target="_blank" rel="noopener noreferrer">
-          <Button className="hover:gap-4">
-            <FaWhatsapp /> <ArrowRight />
-          </Button>
+        <Link
+          href={WA_LINK}
+          target="_blank"
+          rel="noopener noreferrer"
+          className={cn(
+            buttonVariants({ size: "lg" }),
+            "mt-4 gap-2 rounded-full px-3 hover:gap-4",
+          )}
+        >
+          <FaWhatsapp /> <ArrowRight />
         </Link>
         <br />
         Jangan ragu menghubungi tim Kang Sayoer untuk permintaan kebutuhanmu.

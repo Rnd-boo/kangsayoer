@@ -4,6 +4,7 @@ import Navbar from "@/components/common/navbar";
 
 import { Plus_Jakarta_Sans, DM_Sans } from "next/font/google";
 import Footer from "./_components/footer";
+import { SITE_URL } from "@/lib/site";
 
 const jakartaSans = Plus_Jakarta_Sans({
   variable: "--font-jakarta",
@@ -18,7 +19,7 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://kangsayoer.com"), // confirm your real domain
+  metadataBase: new URL(SITE_URL), // confirm your real domain
   title: {
     default: "Kang Sayoer - Supplier Sayur, Buah & Bahan FnB di Medan",
     template: "%s | Kang Sayoer",

@@ -12,20 +12,12 @@ const jsonLd = {
   url: "https://kangsayoer.com",
   email: "cs@kangsayoer.com",
   telephone: "+6287868470260",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "Jl. Berjaya Komplek Cemara Asri",
-    addressLocality: "Medan",
-    addressRegion: "Sumatera Utara",
-    postalCode: "20221", // your real postal code
-    addressCountry: "ID",
-  },
   areaServed: { "@type": "City", name: "Medan" },
   sameAs: ["https://instagram.com/kang.sayoer"],
 };
 export default function Home() {
   return (
-    <div>
+    <main>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -44,7 +36,7 @@ export default function Home() {
         </div>
         <Image
           src="/heroImage.webp"
-          alt="food-resources"
+          alt="Kantong belanja berisi sayur, buah, telur, susu, dan minyak segar"
           width={1210}
           height={833}
           className="h-auto w-full"
@@ -79,11 +71,11 @@ export default function Home() {
       <div className="mb-16 mt-2 flex justify-center sm:mb-20">
         <ProductSection />
       </div>
-      <h3 className="mb-4 px-4 text-center text-2xl font-semibold sm:text-3xl font-heading">
+      <h2 className="mb-4 px-4 text-center text-2xl font-semibold sm:text-3xl font-heading">
         Kenapa <span className="text-primary">Kang Sayoer?</span>
-      </h3>
+      </h2>
       <FeatureCard />
       <AccordionDemo />
-    </div>
+    </main>
   );
 }

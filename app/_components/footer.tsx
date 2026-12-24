@@ -2,6 +2,7 @@ import { FaInstagram } from "react-icons/fa6";
 import { EMAIL, PHONE_DISPLAY, WA_LINK } from "@/lib/constant/constant";
 import Link from "next/link";
 import AuroraLazy from "@/components/common/aurora-lazy";
+import { PRODUCT_CATEGORIES } from "@/lib/site";
 
 // Add Facebook / X back here once you have real account URLs.
 const socials = [
@@ -10,14 +11,6 @@ const socials = [
     href: "https://instagram.com/kang.sayoer",
     Icon: FaInstagram,
   },
-];
-
-const categories = [
-  { href: "/product/vegetables", label: "Sayuran" },
-  { href: "/product/fruit", label: "Buah" },
-  { href: "/product/spices", label: "Rempah" },
-  { href: "/product/proteins", label: "Lauk" },
-  { href: "/product/oil", label: "Minyak & Saus" },
 ];
 
 export default function Footer() {
@@ -66,7 +59,7 @@ export default function Footer() {
           <nav aria-label="Kategori produk" className="md:justify-self-center">
             <p className="text-sm font-semibold">Produk Kami</p>
             <ul className="mt-2 space-y-1 text-sm">
-              {categories.map(({ href, label }) => (
+              {PRODUCT_CATEGORIES.map(({ href, label }) => (
                 <li key={href}>
                   <Link href={href} className="hover:underline">
                     {label}

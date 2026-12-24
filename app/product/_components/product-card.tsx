@@ -15,6 +15,7 @@ export default function ProductCard({ products }: { products: Product[] }) {
               src={product.image}
               height={400}
               width={400}
+              sizes="96px"
               draggable={false}
               className="size-20 shrink-0 rounded-sm object-cover shadow-xl/20 shadow-primary sm:size-24"
             />
